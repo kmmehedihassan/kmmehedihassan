@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="./assets/btn/linkedin.svg" height="34" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/mehedi-hassan-162908249/"><img src="./assets/btn/linkedin.svg" height="34" alt="LinkedIn" /></a>
   <a href="mailto:mehedihassan41137@gmail.com"><img src="./assets/btn/email.svg" height="34" alt="Email me" /></a>
   <a href="https://github.com/Datacrata"><img src="./assets/btn/datacrata.svg" height="34" alt="Datacrata" /></a>
   <a href="mailto:mehedihassan41137@gmail.com?subject=Research%20collaboration"><img src="./assets/btn/collab.svg" height="34" alt="Open to research collabs" /></a>
