@@ -1,135 +1,206 @@
-<!--- START --->
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3b73,100:7c3aed&height=200&section=header&text=K.%20M.%20Mehedi%20Hassan&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20ML%20Researcher&descSize=18&descAlignY=56&animation=fadeIn" alt="K. M. Mehedi Hassan" width="100%" />
+</p>
 
-<!-- <div align="center">
+<p align="center">
   <a href="https://github.com/kmmehedihassan">
-    <img src="https://user-images.githubusercontent.com/74038190/212257465-93562736-2d62-4f7a-8081-97454f6b72e1.gif" alt="K. M. Mehedi Hassan - GitHub Banner" width="100%"/>
-  </a>
-</div> -->
-
-<!-- <h1 align="center">Hi there <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">, I'm K. M. Mehedi Hassan</h1>
-<h3 align="center">Full-Stack Developer • Python & AI Enthusiast • CSE Graduate</h3>
-
-<p align="center">
-  <a href="mailto:mehedihassan41137@gmail.com" target="_blank"><img alt="Email" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/[YOUR_LINKEDIN]" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://github.com/kmmehedihassan" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="[YOUR_CV_LINK]" target="_blank"><img alt="Resume/CV" src="https://img.shields.io/badge/View%20Resume-PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"></a>
-</p> --> 
-
-<h1 align="center">Hi 👋, I'm K. M. Mehedi Hassan</h1>
-<p align="center">
-  Python & AI enthusiast • Full-Stack Developer  
-</p>
-
-<p align="center">
-  <a href="mailto:mehedihassan41137@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/[YOUR_LINKEDIN]"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://github.com/kmmehedihassan"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="[YOUR_CV_LINK]" target="_blank" rel="noopener noreferrer">
-    <img alt="Resume" src="https://img.shields.io/badge/Resume-PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&lines=AI+Engineer+%40+Datacrata;Building+LLM+agents+that+hold+up+in+production;Researching+low-resource+NLP+and+graph+ML;Python+%C2%B7+FastAPI+%C2%B7+LangGraph+%C2%B7+PyTorch+%C2%B7+React" alt="Typing intro" />
   </a>
 </p>
 
-<p align="left">
-  🎓 B.Sc in Computer Science & Engineering from <strong>Islamic University of Technology (IUT)</strong>.  
-  💻 Backend developer with expertise in Python ecosystems (Django, FastAPI) and secure full-stack applications.  
-  🤖 Published author: “Occupant-Centered Lighting and Shading Control Using Machine Learning on a Low-Cost Microcontroller” (NCIM 2025).  
-  🚀 Aspiring AI Full-Stack Engineer, building PoCs and real-world products.
+<p align="center">
+  <a href="https://www.linkedin.com/in/mehedi-hassan-162908249/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mehedihassan41137@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/Datacrata"><img src="https://img.shields.io/badge/Datacrata-AI_Engineer-7C3AED?style=flat-square&logo=github&logoColor=white" alt="Datacrata" /></a>
+  <img src="https://komarev.com/ghpvc/?username=kmmehedihassan&style=flat-square&color=1f3b73&label=profile+views" alt="Profile views" />
 </p>
 
 ---
 
-### 🚀 What I’m Building & Exploring
+### 👋 About me
 
-- ⚡ High-performance APIs with **FastAPI** & **Django**  
-- 🛡️ Secure MERN applications (Helmet, CORS, Rate-Limit, JWT, TOTP, AES-256)  
-- 🤖 Embedded ML on microcontrollers (Arduino Uno pipelines)  
-- 🧠 LLM + RAG integrations for intelligent assistants  
-- 🐳 Dockerized services & **CI/CD** pipelines  
-- 🗄️ Advanced data design: MongoDB, PostgreSQL, MySQL  
+I work on the gap between a model that looks good in a notebook and a system people can actually use. At **Datacrata** I build LLM agents, guardrails, document-understanding pipelines and the FastAPI backends around them. Outside of work I do research, mostly on Bengali NLP and graph learning, and I ship side projects to stay honest about the full stack.
 
----
+```python
+class Mehedi:
+    role       = "AI Engineer @ Datacrata"          # since Feb 2026
+    research   = ["low-resource NLP (Bengali)", "graph ML", "robust ML", "embedded ML"]
+    building   = ["LLM agents + guardrails", "document AI / OCR", "forecasting APIs"]
+    stack      = ["Python", "PyTorch", "LangGraph", "FastAPI", "PostgreSQL", "React"]
+    studied    = "B.Sc. CSE, Islamic University of Technology (IUT)"
+    based_in   = "Bangladesh"
 
-### 🔧 Technologies & Tools
-
-<p align="left">
-  <strong>Languages:</strong><br/>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img alt="R" src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white">
-  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-%2300599C?style=for-the-badge&logo=c%2B%2B&logoColor=white">
-  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-</p>
-
-<p align="left">
-  <strong>Frontend:</strong><br/>
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-  <img alt="TailwindCSS" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white">
-</p>
-
-<p align="left">
-  <strong>Backend & Frameworks:</strong><br/>
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi">
-  <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white">
-  <img alt="Express" src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white">
-</p>
-
-<p align="left">
-  <strong>Databases & ORMs:</strong><br/>
-  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white">
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white">
-</p>
-
-<p align="left">
-  <strong>Tools & Platforms:</strong><br/>
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-  <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white">
-  <img alt="Swagger" src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black">
-</p>
+    def now(self):
+        return "evaluating agents properly, and finishing two graph ML papers"
+```
 
 ---
 
-### 💼 Key Projects
+### 🧠 What I do at work
 
-**SecureMERN**  
-- 6-layer security stack (Helmet, CORS, Rate-Limit, JWT, TOTP, AES-256-CBC)  
-- Field-level encryption for PII in MongoDB  
-- Auth API with 15-min JWT & 7-day refresh  
-- 🔗 [Repo](https://github.com/kmmehedihassan/SecureMERN)
-
-**Occupant-Centered Lighting & Shading Control**  
-- ML pipeline on Arduino Uno (PIR, LDR, MG811 CO₂, DHT22, RTC)  
-- Accepted at NCIM 2025  
-- 📄 “Occupant-Centered Lighting and Shading Control Using Machine Learning on a Low-Cost Microcontroller”
-
-**Trekker**  
-- React.js & Django tour/hotel booking platform  
-- Real-time bookings & payment integration  
-- 🔗 [Repo](https://github.com/kmmehedihassan/Trekker)
-
-**IUT CP Scheduler**  
-- Cross-platform React Native app for course timetables  
-- 🔗 [Repo](https://github.com/kmmehedihassan/IUT-CP-Scheduler)
+- **Agentic assistants:** LangGraph agents with an LLM-judge + rewriter guardrail loop, deterministic fact checks, user memory and intent routing that copes with Bangla and Banglish input
+- **Document AI:** turning messy scans (prescriptions, law reports) into structured, validated JSON with OCR and vision LLMs
+- **ML backends:** FastAPI services with role-based access control, async Postgres and forecasting endpoints
+- **Internal tooling:** contributed to [FastForge](https://github.com/Datacrata/fastforge), our FastAPI + React framework and code generator; real-time voice calling with the Agora RTC SDK
 
 ---
 
-### 🌟 Featured Projects
+### 🔬 Research
 
-**AI-Driven Chatbot SaaS**  
-- FastAPI + Pinecone RAG for real-time Q&A  
-- OAuth, Twilio/WhatsApp chat, AssemblyAI transcription  
-- Deployed on Vercel & Heroku
+| Topic | What I found / built | Status |
+|---|---|---|
+| **Cross-lingual transfer for Bengali** (NER, QA, sentiment) | Benchmarked mBERT, XLM-R, MuRIL and BanglaBERT. MuRIL roughly halves the zero-shot NER gap; just 100 labelled Bengali sentences push mBERT NER from 70.5 to 76.3 F1; Hindi doesn't beat English as a source language because of script mismatch | Thesis done, journal manuscript (ACM TALLIP) |
+| **Backprop-free graph learning** (SDF, DRCF) | Two node-classification models with no convolutions and no gradient training: sketch-based diffusion, and a distributionally robust energy model with closed-form updates | Targeting IEEE TKDE / TPAMI |
+| **Calibrated aerial search** (BEACON) | Open-vocabulary drone search that stays calibrated under an energy budget | Paper written |
+| **Maritime identity fraud** (KEEL) | Matching AIS tracks to SAR detections as unbalanced optimal transport to catch spoofed ships | In progress |
+| **Embedded ML for buildings** | Occupant-aware lighting and shading control on an Arduino Uno (PIR, LDR, CO₂, DHT22) | **Published, NCIM 2025** |
 
 ---
 
-### 📊 GitHub Stats
+### 🚀 Things I've shipped
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kmmehedihassan&show_icons=true&theme=dark&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kmmehedihassan&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
-  <img src="https://github-profile-trophy.vercel.app/?username=kmmehedihassan&theme=onedark&no-frame=true&row=1&column=6" alt="Trophies" />
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[📝 Online Exam Portal](https://github.com/kmmehedihassan/exam-portal)**<br/>
+MCQ, short and creative-question exams in Bangla with LaTeX math. Scans a question paper into editable questions, auto-marks photo answers, shows per-topic weak spots.<br/>
+<sub>JavaScript · Supabase · Edge Functions</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[🤝 Jogaar](https://github.com/kmmehedihassan/Jogaar)** · [live](https://kmmehedihassan.github.io/Jogaar/)<br/>
+Crowdfunding for small businesses in Bangladesh with reward tiers and real bKash / Nagad / card payments through SSLCommerz.<br/>
+<sub>React · Node.js · PostgreSQL · CI</sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**[🔐 SecureMERN](https://github.com/kmmehedihassan/SecureMERN)** · [live](https://securemern.onrender.com)<br/>
+Auth built properly: authenticator 2FA, recovery codes, breached-password checks, device sessions, brute-force lockout.<br/>
+<sub>React 19 · Express 5 · MongoDB</sub>
+
+</td>
+<td valign="top">
+
+**[🌱 Kaizen](https://github.com/kmmehedihassan/kaizen-mood-journal)** · [live](https://kaizen-quote-website7.vercel.app)<br/>
+Private mood journal with an LLM companion that works with OpenAI, Groq, Hugging Face or a local Ollama model, and falls back to rules when offline.<br/>
+<sub>Next.js 15 · TypeScript · Tailwind</sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**[🧭 Wandra](https://github.com/kmmehedihassan/Wandra)** · [live](https://kmmehedihassan.github.io/Wandra/)<br/>
+Travel booking for Bangladesh: tours and hotels with live availability, online payment and a travel blog.<br/>
+<sub>React · Django REST · Postgres</sub>
+
+</td>
+<td valign="top">
+
+**[🎉 GoEvent](https://github.com/kmmehedihassan/GoEvent)** · [live](https://kmmehedihassan.github.io/GoEvent/)<br/>
+Venue booking with customer, organizer and admin roles, live pricing and no double bookings.<br/>
+<sub>React · Spring Boot · Java 17</sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**[📡 Contest Radar](https://github.com/kmmehedihassan/ContestRadar)** · [live](https://kmmehedihassan.github.io/ContestRadar/)<br/>
+Every upcoming Codeforces, AtCoder, LeetCode and CodeChef round in your own time zone, with reminders.<br/>
+<sub>React · Vite</sub>
+
+</td>
+<td valign="top">
+
+**[🪙 CSS Niffler](https://github.com/kmmehedihassan/CSS-Niffler)** · [live](https://kmmehedihassan.github.io/CSS-Niffler/) &nbsp;|&nbsp; **[🕹️ BorgoHub](https://github.com/kmmehedihassan/BorgoHub)** · [live](https://borgohub.netlify.app)<br/>
+A game that teaches Flexbox and Grid in 39 levels, and a zero-dependency arcade PWA.<br/>
+<sub>HTML · CSS · JavaScript</sub>
+
+</td>
+</tr>
+</table>
+
+---
+
+### 🛠️ Toolbox
+
+**AI / ML**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="ML tools" />
+  <br/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/MCP-111111?style=flat-square&logo=modelcontextprotocol&logoColor=white" />
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white" />
+  <img src="https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square&logoColor=black" />
+  <img src="https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" />
+</p>
+
+**Languages, backend, frontend, data and infra**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,ts,js,java,cpp,r,latex&theme=dark" alt="Languages" /><br/>
+  <img src="https://skillicons.dev/icons?i=fastapi,django,flask,nodejs,express,spring,react,nextjs,tailwind,vite&theme=dark" alt="Frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,supabase,docker,githubactions,linux,git,azure,gcp&theme=dark" alt="Data and infra" />
+</p>
+
+---
+
+### 🏅 Certifications
+
+<p>
+  <img src="https://img.shields.io/badge/LangChain-LangChain_(Python)-1C3C3C?style=flat-square&logo=langchain" />
+  <img src="https://img.shields.io/badge/LangChain-Deep_Agents-1C3C3C?style=flat-square&logo=langchain" />
+  <img src="https://img.shields.io/badge/LangChain-Agent_Evals-1C3C3C?style=flat-square&logo=langchain" />
+  <img src="https://img.shields.io/badge/LangChain-LangSmith_Agent_Server-1C3C3C?style=flat-square&logo=langchain" />
+  <img src="https://img.shields.io/badge/LangChain-Monitoring_Production_Agents-1C3C3C?style=flat-square&logo=langchain" />
+  <br/>
+  <img src="https://img.shields.io/badge/Anthropic-Claude_Code_in_Action-D97757?style=flat-square&logo=anthropic" />
+  <img src="https://img.shields.io/badge/Anthropic-Model_Context_Protocol-D97757?style=flat-square&logo=anthropic" />
+  <img src="https://img.shields.io/badge/Anthropic-AI_Fluency-D97757?style=flat-square&logo=anthropic" />
+  <br/>
+  <img src="https://img.shields.io/badge/Microsoft-Applied_Skill:_Gen_AI_Chat_App_(Foundry_SDK)-0078D4?style=flat-square&logo=microsoft" />
+  <img src="https://img.shields.io/badge/Google_Cloud-Intro_to_Generative_AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
+</p>
+
+---
+
+### 📊 GitHub activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kmmehedihassan&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kmmehedihassan&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=kmmehedihassan&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak" />
+</p>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kmmehedihassan&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" alt="Contribution graph" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kmmehedihassan/kmmehedihassan/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kmmehedihassan/kmmehedihassan/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/kmmehedihassan/kmmehedihassan/output/github-snake-dark.svg" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1f3b73,100:0d1117&height=110&section=footer" width="100%" alt="" />
+</p>
