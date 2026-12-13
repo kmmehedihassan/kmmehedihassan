@@ -165,21 +165,21 @@ A model on its own is a very clever autocomplete. What turns it into an agent yo
 <a href="https://github.com/kmmehedihassan/exam-portal"><img src="./assets/shots/exam-portal.svg" width="100%" alt="Online Exam Portal" /></a>
 <b><a href="https://github.com/kmmehedihassan/exam-portal">Online Exam Portal</a></b><br/>
 <sub>Bangla exams with LaTeX, photo answers and auto-marking</sub><br/>
-<sub><code>JS · Supabase</code></sub><br/>
+<sub><code>JS · Supabase</code></sub><br/><br/>
 <a href="https://github.com/kmmehedihassan/exam-portal"><img src="./assets/btn/code.svg" height="24" alt="Code" /></a>
 </td>
 <td width="33%" valign="top">
 <a href="https://kmmehedihassan.github.io/Jogaar/"><img src="./assets/shots/jogaar.webp" width="100%" alt="Jogaar" /></a>
 <b><a href="https://kmmehedihassan.github.io/Jogaar/">Jogaar</a></b><br/>
 <sub>Crowdfunding for small businesses, real bKash payments</sub><br/>
-<sub><code>React · Node · Postgres</code></sub><br/>
+<sub><code>React · Node · Postgres</code></sub><br/><br/>
 <a href="https://kmmehedihassan.github.io/Jogaar/"><img src="./assets/btn/live.svg" height="24" alt="Live demo" /></a> <a href="https://github.com/kmmehedihassan/Jogaar"><img src="./assets/btn/code.svg" height="24" alt="Code" /></a>
 </td>
 <td width="33%" valign="top">
 <a href="https://securemern.onrender.com"><img src="./assets/shots/securemern.webp" width="100%" alt="SecureMERN" /></a>
 <b><a href="https://securemern.onrender.com">SecureMERN</a></b><br/>
 <sub>2FA, breached-password checks, device sessions</sub><br/>
-<sub><code>React · Express · MongoDB</code></sub><br/>
+<sub><code>React · Express · MongoDB</code></sub><br/><br/>
 <a href="https://securemern.onrender.com"><img src="./assets/btn/live.svg" height="24" alt="Live demo" /></a> <a href="https://github.com/kmmehedihassan/SecureMERN"><img src="./assets/btn/code.svg" height="24" alt="Code" /></a>
 </td>
 </tr>
@@ -188,21 +188,21 @@ A model on its own is a very clever autocomplete. What turns it into an agent yo
 <a href="https://kaizen-quote-website7.vercel.app"><img src="./assets/shots/kaizen.webp" width="100%" alt="Kaizen" /></a>
 <b><a href="https://kaizen-quote-website7.vercel.app">Kaizen</a></b><br/>
 <sub>Private mood journal with an LLM companion</sub><br/>
-<sub><code>Next.js · TypeScript</code></sub><br/>
+<sub><code>Next.js · TypeScript</code></sub><br/><br/>
 <a href="https://kaizen-quote-website7.vercel.app"><img src="./assets/btn/live.svg" height="24" alt="Live demo" /></a> <a href="https://github.com/kmmehedihassan/kaizen-mood-journal"><img src="./assets/btn/code.svg" height="24" alt="Code" /></a>
 </td>
 <td width="33%" valign="top">
 <a href="https://kmmehedihassan.github.io/Wandra/"><img src="./assets/shots/wandra.webp" width="100%" alt="Wandra" /></a>
 <b><a href="https://kmmehedihassan.github.io/Wandra/">Wandra</a></b><br/>
 <sub>Tours and hotels in Bangladesh, live availability</sub><br/>
-<sub><code>React · Django REST</code></sub><br/>
+<sub><code>React · Django REST</code></sub><br/><br/>
 <a href="https://kmmehedihassan.github.io/Wandra/"><img src="./assets/btn/live.svg" height="24" alt="Live demo" /></a> <a href="https://github.com/kmmehedihassan/Wandra"><img src="./assets/btn/code.svg" height="24" alt="Code" /></a>
 </td>
 <td width="33%" valign="top">
 <a href="https://kmmehedihassan.github.io/GoEvent/"><img src="./assets/shots/goevent.webp" width="100%" alt="GoEvent" /></a>
 <b><a href="https://kmmehedihassan.github.io/GoEvent/">GoEvent</a></b><br/>
 <sub>Venue booking for three roles, no double bookings</sub><br/>
-<sub><code>React · Spring Boot</code></sub><br/>
+<sub><code>React · Spring Boot</code></sub><br/><br/>
 <a href="https://kmmehedihassan.github.io/GoEvent/"><img src="./assets/btn/live.svg" height="24" alt="Live demo" /></a> <a href="https://github.com/kmmehedihassan/GoEvent"><img src="./assets/btn/code.svg" height="24" alt="Code" /></a>
 </td>
 </tr>
@@ -211,21 +211,21 @@ A model on its own is a very clever autocomplete. What turns it into an agent yo
 <a href="https://kmmehedihassan.github.io/ContestRadar/"><img src="./assets/shots/contestradar.webp" width="100%" alt="Contest Radar" /></a>
 <b><a href="https://kmmehedihassan.github.io/ContestRadar/">Contest Radar</a></b><br/>
 <sub>Every coding contest in your time zone</sub><br/>
-<sub><code>React · Vite</code></sub><br/>
+<sub><code>React · Vite</code></sub><br/><br/>
 <a href="https://kmmehedihassan.github.io/ContestRadar/"><img src="./assets/btn/live.svg" height="24" alt="Live demo" /></a> <a href="https://github.com/kmmehedihassan/ContestRadar"><img src="./assets/btn/code.svg" height="24" alt="Code" /></a>
 </td>
 <td width="33%" valign="top">
 <a href="https://kmmehedihassan.github.io/CSS-Niffler/"><img src="./assets/shots/css-niffler.webp" width="100%" alt="CSS Niffler" /></a>
 <b><a href="https://kmmehedihassan.github.io/CSS-Niffler/">CSS Niffler</a></b><br/>
 <sub>Learn Flexbox and Grid in 39 game levels</sub><br/>
-<sub><code>HTML · CSS · JS</code></sub><br/>
+<sub><code>HTML · CSS · JS</code></sub><br/><br/>
 <a href="https://kmmehedihassan.github.io/CSS-Niffler/"><img src="./assets/btn/live.svg" height="24" alt="Live demo" /></a> <a href="https://github.com/kmmehedihassan/CSS-Niffler"><img src="./assets/btn/code.svg" height="24" alt="Code" /></a>
 </td>
 <td width="33%" valign="top">
 <a href="https://borgohub.netlify.app"><img src="./assets/shots/borgohub.webp" width="100%" alt="BorgoHub" /></a>
 <b><a href="https://borgohub.netlify.app">BorgoHub</a></b><br/>
 <sub>Zero-dependency neon arcade, offline PWA</sub><br/>
-<sub><code>JavaScript · PWA</code></sub><br/>
+<sub><code>JavaScript · PWA</code></sub><br/><br/>
 <a href="https://borgohub.netlify.app"><img src="./assets/btn/live.svg" height="24" alt="Live demo" /></a> <a href="https://github.com/kmmehedihassan/BorgoHub"><img src="./assets/btn/code.svg" height="24" alt="Code" /></a>
 </td>
 </tr>
