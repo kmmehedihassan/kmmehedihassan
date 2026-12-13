@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 449" width="900" height="449" role="img" aria-label="Terminal: whoami, focus areas and research log">
+  <defs>
+    <linearGradient id="tbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f1424"/><stop offset="1" stop-color="#0b0f1a"/>
+    </linearGradient>
+    <style>
+      text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; font-size: 15px; }
+      .ln { opacity: 0; animation: show .25s ease-out forwards; }
+      @keyframes show { to { opacity: 1 } }
+      .cursor { opacity: 0; animation: blink 1s step-end infinite; }
+      @keyframes blink { 0%,100% { opacity: 1 } 50% { opacity: 0 } }
+    </style>
+  </defs>
+  <rect width="900" height="449" rx="14" fill="url(#tbg)" stroke="#2a3150"/>
+  <rect width="900" height="40" rx="14" fill="#161c2e"/>
+  <rect y="26" width="900" height="14" fill="#161c2e"/>
+  <circle cx="26" cy="20" r="6.5" fill="#ff5f57"/><circle cx="48" cy="20" r="6.5" fill="#febc2e"/><circle cx="70" cy="20" r="6.5" fill="#28c840"/>
+  <text x="450.0" y="25" text-anchor="middle" fill="#64748b" style="font-size:13px">mehedi@lab: ~</text>
+  <g class="ln" style="animation-delay:0.30s"><text x="28" y="70"><tspan fill="#2dd4bf">❯</tspan> <tspan fill="#e2e8f0">whoami</tspan></text></g><text class="ln" style="animation-delay:0.85s" x="28" y="97" fill="#cbd5e1">K. M. Mehedi Hassan · AI Engineer @ Datacrata · ML researcher · Bangladesh</text><g class="ln" style="animation-delay:1.20s"><text x="28" y="124"><tspan fill="#2dd4bf">❯</tspan> <tspan fill="#e2e8f0">cat focus.txt</tspan></text></g><text class="ln" style="animation-delay:1.75s" x="28" y="151" fill="#c4b5fd">→ LLM agents that stay on-policy in production</text><text class="ln" style="animation-delay:2.05s" x="28" y="178" fill="#c4b5fd">→ Document AI: messy scans in, schema-valid JSON out</text><text class="ln" style="animation-delay:2.35s" x="28" y="205" fill="#c4b5fd">→ agent harnesses: context, tools, memory, guardrails, evals</text><text class="ln" style="animation-delay:2.65s" x="28" y="232" fill="#c4b5fd">→ Bengali NLP · graph ML · complex networks</text><g class="ln" style="animation-delay:2.95s"><text x="28" y="259"><tspan fill="#2dd4bf">❯</tspan> <tspan fill="#e2e8f0">git log --oneline research/</tspan></text></g><text class="ln" style="animation-delay:3.50s" x="28" y="286"><tspan fill="#fbbf24">e5a7f20</tspan>  <tspan fill="#cbd5e1">agents: TrustBench, 40 scenarios × 4 language varieties</tspan></text><text class="ln" style="animation-delay:3.80s" x="28" y="313"><tspan fill="#fbbf24">a1f3c9e</tspan>  <tspan fill="#cbd5e1">graph-ml: SDF + DRCF, backprop-free → TKDE / TPAMI</tspan></text><text class="ln" style="animation-delay:4.10s" x="28" y="340"><tspan fill="#fbbf24">7be20d4</tspan>  <tspan fill="#cbd5e1">networks: community detection on citation graphs</tspan></text><text class="ln" style="animation-delay:4.40s" x="28" y="367"><tspan fill="#fbbf24">3d9b512</tspan>  <tspan fill="#cbd5e1">nlp: Bengali cross-lingual transfer → ACM TALLIP</tspan></text><text class="ln" style="animation-delay:4.70s" x="28" y="394"><tspan fill="#fbbf24">c04e1aa</tspan>  <tspan fill="#cbd5e1">embedded-ml: published at NCIM 2025 ✔</tspan></text><g class="ln" style="animation-delay:5.00s"><text x="28" y="421"><tspan fill="#2dd4bf">❯</tspan> <tspan fill="#e2e8f0"></tspan></text><rect class="cursor" x="46" y="406" width="10" height="19" fill="#a78bfa" style="animation-delay:5.00s"/></g>
+</svg>
