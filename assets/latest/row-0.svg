@@ -10,8 +10,8 @@
   <text x="26" y="44" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="22" font-weight="700" fill="#a78bfa" fill-opacity="0.85">01</text>
   <text x="76" y="30" font-family="'Segoe UI','Inter',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f5f9">exam-portal <tspan font-size="13" fill="#a78bfa">↗</tspan></text>
   <text x="76" y="51" font-family="'Segoe UI','Inter',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="12.5" fill="#94a3b8">No description yet</text>
-  <circle cx="742" cy="35.0" r="5" fill="#f1e05a"/>
-  <text x="753" y="39.0" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#cbd5e1">JavaScript</text>
+  <circle cx="742" cy="35.0" r="5" fill="#336790"/>
+  <text x="753" y="39.0" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#cbd5e1">PLpgSQL</text>
   <text x="862" y="39.0" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#fbbf24">★ 0</text>
   <circle cx="922" cy="35.0" r="4" fill="#4ade80"/>
   <circle cx="922" cy="35.0" r="4" fill="none" stroke="#4ade80" stroke-width="1.5"><animate attributeName="r" values="4;11" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="1.8s" repeatCount="indefinite"/></circle>
