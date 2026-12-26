@@ -240,7 +240,7 @@ A model on its own is a very clever autocomplete. What turns it into an agent yo
 <a href="https://github.com/kmmehedihassan/ContestRadar"><img src="./assets/latest/row-3.svg" width="100%" alt="ContestRadar" /></a>
 <a href="https://github.com/kmmehedihassan/Jogaar"><img src="./assets/latest/row-4.svg" width="100%" alt="Jogaar" /></a>
 
-<sub>Refreshed automatically on 25 Dec 2026.</sub>
+<sub>Refreshed automatically on 26 Dec 2026.</sub>
 <!-- LATEST:END -->
 
 ---
