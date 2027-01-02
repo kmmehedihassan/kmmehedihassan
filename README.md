@@ -234,13 +234,13 @@ A model on its own is a very clever autocomplete. What turns it into an agent yo
 #### 🕒 Latest commits land here
 
 <!-- LATEST:START -->
-<a href="https://github.com/kmmehedihassan/exam-portal"><img src="./assets/latest/row-0.svg" width="100%" alt="exam-portal" /></a>
-<a href="https://github.com/kmmehedihassan/GoEvent"><img src="./assets/latest/row-1.svg" width="100%" alt="GoEvent" /></a>
-<a href="https://github.com/kmmehedihassan/CSS-Niffler"><img src="./assets/latest/row-2.svg" width="100%" alt="CSS-Niffler" /></a>
-<a href="https://github.com/kmmehedihassan/ContestRadar"><img src="./assets/latest/row-3.svg" width="100%" alt="ContestRadar" /></a>
-<a href="https://github.com/kmmehedihassan/Jogaar"><img src="./assets/latest/row-4.svg" width="100%" alt="Jogaar" /></a>
+<a href="https://github.com/kmmehedihassan/ai-ml-career-path"><img src="./assets/latest/row-0.svg" width="100%" alt="ai-ml-career-path" /></a>
+<a href="https://github.com/kmmehedihassan/exam-portal"><img src="./assets/latest/row-1.svg" width="100%" alt="exam-portal" /></a>
+<a href="https://github.com/kmmehedihassan/GoEvent"><img src="./assets/latest/row-2.svg" width="100%" alt="GoEvent" /></a>
+<a href="https://github.com/kmmehedihassan/CSS-Niffler"><img src="./assets/latest/row-3.svg" width="100%" alt="CSS-Niffler" /></a>
+<a href="https://github.com/kmmehedihassan/ContestRadar"><img src="./assets/latest/row-4.svg" width="100%" alt="ContestRadar" /></a>
 
-<sub>Refreshed automatically on 01 Jan 2027.</sub>
+<sub>Refreshed automatically on 02 Jan 2027.</sub>
 <!-- LATEST:END -->
 
 ---
